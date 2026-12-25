@@ -1,4 +1,4 @@
-# 节点分享 | 12月18日18.9M/S|免费SSR节点/Singbox节点/Shadowrocket节点/Clash节点/V2ray节点机场推荐，在线Clash机场梯子购买推荐  更新时间 2026-12-18 10:58:19
+# 节点分享 | 12月25日20.4M/S|免费V2ray节点/SSR节点/Shadowrocket节点/Clash节点/Singbox节点机场推荐，在线Clash机场梯子购买推荐  更新时间 2026-12-25 10:42:11
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://v2raydog.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://v2raydog.github.io/uploads/2026/12/0-20261218.yaml
-- https://v2raydog.github.io/uploads/2026/12/1-20261218.yaml
-- https://v2raydog.github.io/uploads/2026/12/2-20261218.yaml
-- https://v2raydog.github.io/uploads/2026/12/3-20261218.yaml
-- https://v2raydog.github.io/uploads/2026/12/4-20261218.yaml
+- https://v2raydog.github.io/uploads/2026/12/0-20261225.yaml
+- https://v2raydog.github.io/uploads/2026/12/1-20261225.yaml
+- https://v2raydog.github.io/uploads/2026/12/2-20261225.yaml
+- https://v2raydog.github.io/uploads/2026/12/3-20261225.yaml
+- https://v2raydog.github.io/uploads/2026/12/4-20261225.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://v2raydog.github.io/uploads/2026/12/0-20261218.txt
-- https://v2raydog.github.io/uploads/2026/12/1-20261218.txt
-- https://v2raydog.github.io/uploads/2026/12/2-20261218.txt
-- https://v2raydog.github.io/uploads/2026/12/3-20261218.txt
-- https://v2raydog.github.io/uploads/2026/12/4-20261218.txt
+- https://v2raydog.github.io/uploads/2026/12/0-20261225.txt
+- https://v2raydog.github.io/uploads/2026/12/1-20261225.txt
+- https://v2raydog.github.io/uploads/2026/12/2-20261225.txt
+- https://v2raydog.github.io/uploads/2026/12/3-20261225.txt
+- https://v2raydog.github.io/uploads/2026/12/4-20261225.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://v2raydog.github.io/uploads/2026/12/20261218.json
+- https://v2raydog.github.io/uploads/2026/12/20261225.json
 
 ## 更多Clash节点订阅 ：
 
